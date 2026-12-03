@@ -158,3 +158,8 @@ Le retour arrière fonctionne : la machine est revenue à l'état d'avant la pan
 - Un fichier renommé avec `mv` n'est pas perdu, et l'opération s'inverse en échangeant les deux noms.
 - Réparer à la main est possible quand on suit les indices du système, alors que restaurer un snapshot fait perdre tout ce qui a été fait depuis (d'où le snapshot supplémentaire pris avant l'exercice).
 - Le nom de la machine est lu au démarrage : une correction ne se voit entièrement qu'après un redémarrage.
+
+
+ ## Schéma du laboratoire
+
+![Schéma du laboratoire](schema-lab.png)
